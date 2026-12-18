@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>Образец общей ленты</title>
+<item>
+  <guid>https://example.com/lenta/1</guid>
+  <title>Образец: космический телескоп прислал снимки</title>
+  <link>https://example.com/lenta/1?utm_source=rss&amp;id=7#top</link>
+  <description></description>
+  <pubDate>Fri, 18 Dec 2026 11:00:00 +0300</pubDate>
+  <enclosure url="https://example.com/1.jpg" type="image/jpeg" length="10"/>
+  <category>Наука и техника</category>
+</item>
+<item>
+  <title>Образец: футбольный матч завершился вничью</title>
+  <link>https://example.com/lenta/2</link>
+  <pubDate>Fri, 18 Dec 2026 10:00:00 +0300</pubDate>
+  <category>Неизвестная рубрика</category>
+</item>
+<item>
+  <title>Образец: в городе открыли парк</title>
+  <link>https://example.com/lenta/3</link>
+  <pubDate>Fri, 18 Dec 2026 09:00:00 +0300</pubDate>
+</item>
+</channel></rss>

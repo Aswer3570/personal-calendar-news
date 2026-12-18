@@ -1,0 +1,11 @@
+.confirm {
+  display: grid;
+  flex-basis: 100%;
+  gap: var(--space-3);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}

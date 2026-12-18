@@ -1,0 +1,35 @@
+.label {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-width: 0;
+  min-height: 44px;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+
+  &:has(:disabled) {
+    color: var(--color-muted);
+    cursor: default;
+  }
+}
+
+// Тег нужен, чтобы размер был сильнее общего стиля флажков.
+input.checkbox {
+  width: 26px;
+  height: 26px;
+  border: 1.5px solid var(--color-line-strong);
+  border-radius: 50%;
+  appearance: none;
+  cursor: inherit;
+  transition:
+    background-color 0.2s,
+    border-color 0.2s;
+
+  &:checked {
+    border-color: transparent;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 12.5 4 4 8-9'/%3E%3C/svg%3E")
+      center / 20px no-repeat;
+    background-origin: border-box;
+    background-clip: border-box;
+  }
+}

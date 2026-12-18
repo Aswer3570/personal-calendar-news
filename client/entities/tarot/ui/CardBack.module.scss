@@ -1,0 +1,12 @@
+.back {
+  --unit: calc(var(--card-width, 96px) / 96);
+
+  flex: none;
+  width: calc(96 * var(--unit));
+  height: calc(160 * var(--unit));
+  border: calc(6 * var(--unit)) solid var(--color-ink);
+  border-radius: calc(18 * var(--unit));
+  background:
+    radial-gradient(circle, var(--color-lavender) 1.5px, transparent 2px) 0 0 / 12px 12px,
+    var(--color-ink);
+}

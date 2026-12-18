@@ -1,0 +1,158 @@
+.throw {
+  --size: 112px;
+
+  display: grid;
+  justify-items: center;
+  perspective: 900px;
+}
+
+.tilt {
+  transform: rotateX(-20deg) rotateY(-26deg);
+  transform-style: preserve-3d;
+  animation: drop 1.5s;
+}
+
+.cube {
+  position: relative;
+  width: var(--size);
+  height: var(--size);
+  transform: rotateX(var(--turn-x)) rotateY(var(--turn-y));
+  transform-style: preserve-3d;
+  animation: roll 1.5s cubic-bezier(0.15, 0.6, 0.25, 1);
+}
+
+.side {
+  position: absolute;
+  inset: 0;
+  transform-style: preserve-3d;
+
+  &:nth-child(2) {
+    transform: rotateX(90deg);
+  }
+
+  &:nth-child(3) {
+    transform: rotateY(90deg);
+  }
+
+  &:nth-child(4) {
+    transform: rotateY(-90deg);
+  }
+
+  &:nth-child(5) {
+    transform: rotateX(-90deg);
+  }
+
+  &:nth-child(6) {
+    transform: rotateY(180deg);
+  }
+}
+
+.face,
+.core {
+  position: absolute;
+  backface-visibility: hidden;
+}
+
+.face {
+  inset: 0;
+  border-radius: 9px;
+  background: linear-gradient(145deg, #4c4c54, var(--color-ink) 75%);
+  fill: var(--color-paper);
+  transform: translateZ(calc(var(--size) / 2));
+}
+
+// Скруглённые грани не сходятся в углах. Сердцевина с прямыми углами закрывает эти щели.
+.core {
+  inset: 1px;
+  background: #2b2b30;
+  transform: translateZ(calc(var(--size) / 2 - 1px));
+}
+
+.shadow {
+  width: 130px;
+  height: 18px;
+  margin-top: 34px;
+  border-radius: 50%;
+  background: rgb(22 22 24 / 22%);
+  filter: blur(8px);
+  animation: land 1.5s;
+}
+
+.waiting {
+  .tilt,
+  .shadow {
+    animation: none;
+  }
+
+  .cube {
+    animation: spin 0.9s linear infinite;
+  }
+}
+
+@keyframes roll {
+  from {
+    transform: rotateX(calc(var(--turn-x) + 720deg)) rotateY(calc(var(--turn-y) - 900deg));
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: rotateX(360deg) rotateY(360deg);
+  }
+}
+
+// Падение с тремя затухающими отскоками.
+@keyframes drop {
+  0% {
+    transform: translate(-150px, -230px) rotateX(-20deg) rotateY(-26deg);
+    animation-timing-function: ease-in;
+  }
+
+  30% {
+    transform: translate(-70px, 0) rotateX(-20deg) rotateY(-26deg);
+    animation-timing-function: ease-out;
+  }
+
+  48% {
+    transform: translate(-32px, -38px) rotateX(-20deg) rotateY(-26deg);
+    animation-timing-function: ease-in;
+  }
+
+  66% {
+    transform: translate(-8px, 0) rotateX(-20deg) rotateY(-26deg);
+    animation-timing-function: ease-out;
+  }
+
+  76% {
+    transform: translate(0, -12px) rotateX(-20deg) rotateY(-26deg);
+    animation-timing-function: ease-in;
+  }
+
+  86%,
+  100% {
+    transform: translate(0, 0) rotateX(-20deg) rotateY(-26deg);
+  }
+}
+
+@keyframes land {
+  0% {
+    opacity: 0;
+    transform: translateX(-150px) scale(0.4);
+  }
+
+  30% {
+    opacity: 1;
+    transform: translateX(-70px) scale(1);
+  }
+
+  48% {
+    opacity: 0.5;
+    transform: translateX(-32px) scale(0.7);
+  }
+
+  66%,
+  100% {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}

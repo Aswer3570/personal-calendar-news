@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>Образец ленты с вредным содержимым</title>
+<item>
+  <title><![CDATA[Образец: <b>безопасный</b> заголовок<script>alert(1)</script>]]></title>
+  <link>https://example.com/habr/1</link>
+  <description>&lt;img src="https://example.com/habr.png" onerror="alert(1)"&gt;&lt;p&gt;Цены: 2 &amp;lt; 3&lt;/p&gt;</description>
+  <pubDate>Fri, 18 Dec 2026 10:56:04 GMT</pubDate>
+</item>
+<item>
+  <title>Образец: опасная ссылка</title>
+  <link>javascript:alert(1)</link>
+  <pubDate>Fri, 18 Dec 2026 07:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Образец: дата из будущего</title>
+  <link>https://example.com/habr/3</link>
+  <enclosure url="javascript:alert(1)" type="image/png"/>
+  <pubDate>Fri, 01 Jan 2100 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Образец: без даты</title>
+  <link>https://example.com/habr/4</link>
+</item>
+</channel></rss>

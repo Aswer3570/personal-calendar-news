@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0"><channel><title>Образец ленты с рубриками через дефис</title>
+<item>
+  <title><![CDATA[Образец: вышла новая игра]]></title>
+  <link>https://example.com/3dnews/1</link>
+  <description><![CDATA[ <p>Первый&nbsp;абзац.</p><p>Второй &laquo;абзац&raquo;.</p> ]]></description>
+  <pubDate>Fri, 18 Dec 2026 09:50:00 +0300</pubDate>
+  <category>- игры</category>
+</item>
+<item>
+  <title>Образец: представлен процессор</title>
+  <link>https://example.com/3dnews/2</link>
+  <pubDate>Fri, 18 Dec 2026 08:50:00 +0300</pubDate>
+  <category>- процессоры</category>
+</item>
+</channel></rss>

@@ -1,0 +1,25 @@
+.table {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-4);
+  min-height: 88px;
+}
+
+.history {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 0;
+  list-style: none;
+
+  li {
+    display: flex;
+  }
+}
+
+.rule {
+  margin-top: auto;
+  color: var(--color-muted);
+  font-size: 0.8125rem;
+}

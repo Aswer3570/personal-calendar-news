@@ -1,0 +1,45 @@
+// Размер задаёт родитель через --card-width, всё внутри масштабируется вместе с картой.
+.card {
+  --unit: calc(var(--card-width, 104px) / 104);
+
+  flex: none;
+  width: calc(104 * var(--unit));
+  // С aspect-ratio Safari считает height: 100% внутри без отступов, и карта становится выше.
+  height: calc(104 * 5 / 3 * var(--unit));
+  padding: calc(6 * var(--unit));
+  border-radius: calc(18 * var(--unit));
+  background: var(--gradient-sunset);
+  font-size: calc(13 * var(--unit));
+}
+
+.face {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  align-items: center;
+  justify-items: center;
+  height: 100%;
+  padding: calc(6 * var(--unit)) calc(4 * var(--unit));
+  border: 1px solid rgb(22 22 24 / 35%);
+  border-radius: calc(13 * var(--unit));
+  font-weight: 500;
+  line-height: 1.1;
+  text-align: center;
+}
+
+.reversed {
+  transform: rotate(180deg);
+}
+
+.name {
+  font-size: calc(11 * var(--unit));
+}
+
+.symbol {
+  width: calc(64 * var(--unit));
+  height: calc(64 * var(--unit));
+  fill: none;
+  stroke: currentcolor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.6;
+}

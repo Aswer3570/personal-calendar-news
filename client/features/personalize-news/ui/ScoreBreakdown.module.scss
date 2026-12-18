@@ -1,0 +1,30 @@
+.box {
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-4);
+  border-radius: var(--radius-control);
+  background: var(--color-soft);
+  font-size: 0.875rem;
+}
+
+.rows {
+  display: grid;
+  gap: var(--space-1);
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-3);
+
+  dd {
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+}
+
+.total {
+  padding-top: var(--space-1);
+  border-top: 1px solid var(--color-line);
+  font-weight: 600;
+}

@@ -1,0 +1,100 @@
+:root {
+  --color-page: #eef0f3;
+  --color-paper: #fff;
+  --color-soft: #f4f5f7;
+  --color-soft-hover: #e8eaee;
+  --color-ink: #161618;
+  --color-ink-soft: #3a3a40;
+  --color-muted: #62666f;
+  --color-line: #e3e5ea;
+  --color-line-strong: #878c96;
+  --color-accent: #f2622e;
+  --color-accent-light: #ff9a6c;
+  --color-lavender: #cdc4f5;
+  --color-red: #c62828;
+  --color-red-dark: #a31f1f;
+  --color-red-pale: #fdecea;
+  --color-green: #15753a;
+  --color-green-pale: #e7f5ec;
+  --color-focus: #2f5fe0;
+
+  --color-habit-blue: #1f8fff;
+  --color-habit-green: #0fa958;
+  --color-habit-violet: #9a55ff;
+  --color-habit-orange: #fb5f0a;
+  --color-habit-red: #ff3864;
+  --color-habit-teal: #00a0b4;
+
+  --gradient-sunset:
+    radial-gradient(at 88% 8%, #ffa27d 0, transparent 52%),
+    radial-gradient(at 8% 12%, #cfc8f8 0, transparent 55%),
+    radial-gradient(at 78% 100%, #ffc4d3 0, transparent 55%), #f0eafc;
+  --gradient-accent: linear-gradient(90deg, var(--color-accent-light), var(--color-accent));
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  --radius-small: 10px;
+  --radius-control: 16px;
+  --radius-tile: 24px;
+  --radius-pill: 999px;
+
+  --font-text: 'Golos Text Variable', system-ui, sans-serif;
+
+  color-scheme: light;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
+body {
+  background: var(--color-page);
+  color: var(--color-ink);
+  font-family: var(--font-text);
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input {
+  color: inherit;
+  font: inherit;
+}
+
+legend {
+  padding: 0;
+}
+
+input[type='checkbox'] {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  accent-color: var(--color-ink);
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

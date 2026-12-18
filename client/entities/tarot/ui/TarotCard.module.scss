@@ -1,0 +1,10 @@
+.card {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.result {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-4);
+}

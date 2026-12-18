@@ -1,0 +1,54 @@
+.chart {
+  display: grid;
+  flex: 1;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+  min-height: 200px;
+  padding: 0;
+  list-style: none;
+
+  li {
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    gap: 6px;
+    min-width: 0;
+    text-align: center;
+  }
+}
+
+.percent,
+.weekday {
+  color: var(--color-muted);
+  font-size: 0.75rem;
+  letter-spacing: -0.02em;
+}
+
+.track {
+  display: flex;
+  align-items: flex-end;
+  justify-self: center;
+  width: 100%;
+  max-width: 44px;
+  overflow: hidden;
+  border-radius: var(--radius-pill);
+  background: repeating-linear-gradient(var(--color-soft) 0 5px, var(--color-soft-hover) 5px 6px);
+}
+
+.bar {
+  width: 100%;
+  border-radius: var(--radius-pill);
+  background: linear-gradient(#4a4a50, var(--color-ink));
+  transition: height 0.3s;
+}
+
+.selected {
+  .bar {
+    background: linear-gradient(var(--color-accent-light), var(--color-accent));
+  }
+
+  .percent,
+  .weekday {
+    color: var(--color-ink);
+    font-weight: 600;
+  }
+}

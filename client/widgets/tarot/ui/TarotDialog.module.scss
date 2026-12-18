@@ -1,0 +1,99 @@
+.stage {
+  --card-width: 168px;
+
+  display: grid;
+  padding: var(--space-6) 0;
+  overflow: hidden;
+  border-radius: var(--radius-tile);
+  background: var(--color-soft);
+  perspective: 1100px;
+  place-items: center;
+}
+
+.card {
+  display: grid;
+  transform-style: preserve-3d;
+}
+
+.side {
+  grid-area: 1 / 1;
+  border-radius: 30px;
+  box-shadow: 0 18px 40px rgb(22 22 24 / 22%);
+  backface-visibility: hidden;
+}
+
+.front {
+  transform: rotateY(180deg);
+}
+
+.waiting {
+  animation: sway 0.5s ease-in-out infinite alternate;
+}
+
+.open {
+  transform: rotateY(180deg);
+  animation: open 1.9s;
+}
+
+.result {
+  min-height: 112px;
+  margin-top: var(--space-5);
+}
+
+.meaning {
+  display: grid;
+  gap: var(--space-3);
+  animation: appear 0.5s 1.6s backwards;
+}
+
+.actions {
+  margin-top: var(--space-4);
+}
+
+@keyframes sway {
+  from {
+    transform: rotateZ(-1.5deg);
+  }
+
+  to {
+    transform: rotateZ(1.5deg);
+  }
+}
+
+@keyframes open {
+  0% {
+    transform: translateY(40px) rotateZ(0) scale(0.9) rotateY(0);
+  }
+
+  15% {
+    transform: translateY(0) rotateZ(-4deg) scale(1) rotateY(0);
+  }
+
+  27% {
+    transform: translateY(0) rotateZ(4deg) scale(1) rotateY(0);
+  }
+
+  39% {
+    transform: translateY(0) rotateZ(-3deg) scale(1) rotateY(0);
+  }
+
+  50% {
+    transform: translateY(-6px) rotateZ(0) scale(1.06) rotateY(0);
+    animation-timing-function: cubic-bezier(0.5, 0, 0.2, 1);
+  }
+
+  88% {
+    transform: translateY(-6px) rotateZ(0) scale(1.06) rotateY(180deg);
+  }
+
+  100% {
+    transform: translateY(0) rotateZ(0) scale(1) rotateY(180deg);
+  }
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}

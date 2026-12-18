@@ -1,0 +1,19 @@
+.invitation {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.text {
+  display: grid;
+  flex: 1 1 160px;
+  gap: var(--space-3);
+  justify-items: start;
+}
+
+.rule {
+  margin-top: auto;
+  color: var(--color-muted);
+  font-size: 0.8125rem;
+}

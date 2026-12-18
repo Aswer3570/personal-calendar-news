@@ -1,0 +1,48 @@
+.tile {
+  container-type: inline-size;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  height: 100%;
+  padding: 20px;
+  border-radius: var(--radius-tile);
+  background: var(--color-paper);
+}
+
+.heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-3);
+}
+
+.text {
+  min-width: 0;
+}
+
+.title {
+  font-size: 1.0625rem;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  line-height: 1.3;
+}
+
+.note {
+  color: var(--color-muted);
+  font-size: 0.8125rem;
+}
+
+.flat {
+  height: auto;
+  padding: 0;
+  border-radius: 0;
+}
+
+.sunset {
+  background: var(--gradient-sunset);
+
+  .note {
+    color: var(--color-ink);
+  }
+}

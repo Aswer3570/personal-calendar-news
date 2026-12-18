@@ -1,0 +1,38 @@
+.history {
+  display: grid;
+  gap: 6px;
+}
+
+.days {
+  display: grid;
+  grid-auto-columns: 1fr;
+  grid-auto-flow: column;
+  gap: 3px;
+}
+
+.day {
+  height: 20px;
+  border-radius: 5px;
+}
+
+.done {
+  background: var(--habit-color);
+}
+
+.missed {
+  background: color-mix(in srgb, var(--habit-color) 16%, var(--color-paper));
+}
+
+.before_start {
+  background: color-mix(in srgb, var(--habit-color) 7%, var(--color-paper));
+}
+
+.selected {
+  outline: 1.5px solid var(--color-ink);
+  outline-offset: 1px;
+}
+
+.caption {
+  color: var(--color-muted);
+  font-size: 0.8125rem;
+}

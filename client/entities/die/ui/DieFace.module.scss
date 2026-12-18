@@ -1,0 +1,11 @@
+.die {
+  flex: none;
+
+  rect {
+    fill: var(--color-ink);
+  }
+
+  circle {
+    fill: var(--color-paper);
+  }
+}

@@ -1,0 +1,26 @@
+# Зависимости и сборка
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+
+# Данные пользователей. Косая черта в начале нужна: есть ещё app/api/account/data с кодом
+/data/
+*.db
+*.db-shm
+*.db-wal
+
+# Настройки и ключи
+.env*
+.claude/settings.local.json
+
+# Отчёты тестов
+test-results/
+playwright-report/
+coverage/
+
+# Система и редакторы
+.DS_Store
+.idea/
+.vscode/
+*.log

@@ -1,0 +1,11 @@
+.label {
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+.affirmation {
+  font-size: clamp(1.375rem, 8cqi, 1.75rem);
+  letter-spacing: -0.035em;
+  line-height: 1.2;
+  text-wrap: balance;
+}

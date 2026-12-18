@@ -1,0 +1,11 @@
+.skeleton {
+  border-radius: var(--radius-control);
+  background: var(--color-soft-hover);
+  animation: pulse 1.4s ease-in-out infinite alternate;
+}
+
+@keyframes pulse {
+  to {
+    opacity: 0.5;
+  }
+}

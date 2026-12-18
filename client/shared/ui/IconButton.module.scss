@@ -1,0 +1,32 @@
+.button {
+  display: grid;
+  flex: none;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: var(--color-soft);
+  color: var(--color-ink);
+  cursor: pointer;
+  place-items: center;
+  transition:
+    background-color 0.15s,
+    color 0.15s;
+
+  &:hover {
+    background: var(--color-soft-hover);
+  }
+
+  &[aria-pressed='true'],
+  &[aria-expanded='true'] {
+    background: var(--color-ink);
+    color: var(--color-paper);
+  }
+
+  // На сенсорном экране нужна зона нажатия под палец.
+  @media (pointer: coarse) {
+    width: 44px;
+    height: 44px;
+  }
+}
