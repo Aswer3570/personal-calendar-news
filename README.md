@@ -254,4 +254,5 @@ npm run dev
 | [docs/dependencies.md](docs/dependencies.md) | Границы и публичные API модулей |
 | [docs/testing.md](docs/testing.md) | Что и чем проверяется |
 | [docs/docker.md](docs/docker.md) | Образ, том, настройки |
+| [docs/chat-history.md](docs/chat-history.md) | Переписка, в которой создавался проект |
 | [CLAUDE.md](CLAUDE.md), `.claude/rules/` | Правила для агентов |
